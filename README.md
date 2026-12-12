@@ -28,7 +28,7 @@ Funcionalidades principales:
 
 Hay dos formas de usar FosteriaVTT:
 
-### Opción 1: online (recomendada)
+### Opción 1: online
 
 1. Entra en <https://fosteriavtt.onrender.com>.
 2. Crea una cuenta.
